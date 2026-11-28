@@ -37,12 +37,6 @@ I'm always keen to try new technologies and take on work that stretches me as an
 <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub, Linux"><br>
 ![Jupyter](https://img.shields.io/badge/Jupyter-0E1C33?style=flat-square&logo=jupyter&logoColor=77B7FF)
 
-### Currently Learning
-
-- Highly available Kubernetes: multi-node clusters instead of a single k3s node
-- HTTPS, authentication and rate limiting at the edge for public services
-- Cloud data pipelines: moving local ETL work onto AWS storage and orchestration
-
 ### Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-reno--reji--matthew-77B7FF?style=flat-square&labelColor=0E1C33)](https://linkedin.com/in/reno-reji-matthew)
