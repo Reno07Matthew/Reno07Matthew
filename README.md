@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=39D353&center=true&vCenter=true&width=640&lines=Software+Development+%7C+Cloud+%26+DevOps+%7C+Cybersecurity;Building+things+and+the+pipelines+that+ship+them" alt="Software Development | Cloud & DevOps | Cybersecurity" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=39D353&center=true&vCenter=true&width=820&lines=Cloud+%26+DevOps+%7C+Software+Development+%7C+Security;Building+things+and+the+pipelines+that+ship+them" alt="Cloud & DevOps | Software Development | Security" />
 
 </div>
 
@@ -10,7 +10,7 @@ Reno Reji Matthew
 MCA (final year) @ CHRIST University, Bengaluru · graduating 2027
 
 reno@github:~$ cat focus.txt
-software development · cloud & devops · cybersecurity · data engineering
+cloud & devops · software development · cybersecurity · data engineering
 
 reno@github:~$ cat status.txt
 open to internships and graduate engineering roles
@@ -36,8 +36,8 @@ and an ML-based detection-and-response research prototype.
 **Coursework and analytics**
 
 <img src="https://skillicons.dev/icons?i=java,c&theme=dark" alt="Java, C" />
-<img src="https://img.shields.io/badge/Power%20BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=39d353" alt="Power BI" height="48" />
-<img src="https://img.shields.io/badge/Excel-0d1117?style=for-the-badge&logo=microsoftexcel&logoColor=39d353" alt="Excel" height="48" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=0d1117" alt="Power BI" height="48" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&labelColor=0d1117" alt="Excel" height="48" />
 
 ---
 
@@ -77,7 +77,7 @@ and an ML-based detection-and-response research prototype.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Reno07Matthew&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=0d1117&include_all_commits=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Reno07Matthew&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=0d1117" alt="GitHub stats" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reno07Matthew&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=0d1117&langs_count=8&hide=tex,bibtex%20style" alt="Top languages" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=Reno07Matthew&hide_border=true&theme=chartreuse-dark&background=0d1117" alt="GitHub streak" />
@@ -85,6 +85,14 @@ and an ML-based detection-and-response research prototype.
 </div>
 
 ---
+
+```console
+reno@github:~$ cat contact.txt
+linkedin → linkedin.com/in/reno-reji-matthew
+email    → renorejimatthew07@gmail.com
+```
+
+[LinkedIn](https://linkedin.com/in/reno-reji-matthew) · [Email](mailto:renorejimatthew07@gmail.com)
 
 ```console
 reno@github:~$ exit
