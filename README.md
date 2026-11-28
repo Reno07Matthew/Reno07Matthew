@@ -8,14 +8,8 @@
 **Cloud & DevOps engineer in training, with a security-first habit.**
 MCA (final year) at CHRIST University, Bengaluru · graduating 2027 · open to DevOps, cloud and security internships.
 
-I like building small applications and then doing the harder part properly: tests, CI/CD,
-infrastructure as code, monitoring, and security checks around them. Most of my recent work
-is a URL shortener deployed on AWS, a network vulnerability scanner, and an ML-based
-detection-and-response research prototype.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-reno--reji--matthew-77B7FF?style=flat-square&labelColor=0E1C33)](https://linkedin.com/in/reno-reji-matthew)
 [![Email](https://img.shields.io/badge/Email-renorejimatthew07%40gmail.com-77B7FF?style=flat-square&labelColor=0E1C33)](mailto:renorejimatthew07@gmail.com)
-[![snipr](https://img.shields.io/badge/Flagship-snipr-77B7FF?style=flat-square&labelColor=0E1C33)](https://github.com/Reno07Matthew/snipr)
 
 ---
 
