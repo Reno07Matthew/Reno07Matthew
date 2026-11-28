@@ -11,7 +11,7 @@
 
 I'm a final-year MCA student at CHRIST University, Bengaluru, graduating in 2027. I'm interested in software engineering, cloud computing, DevOps and cybersecurity.
 
-I like building applications and then working through the engineering around them: backend services and databases, cloud deployment, CI/CD automation and security checks. The clearest example is snipr, a URL shortener I deployed on AWS with Terraform, a GitHub Actions pipeline and Prometheus monitoring.
+I like building applications and then working through the engineering around them: backend services and databases, cloud deployment, CI/CD automation and security checks.
 
 I'm always keen to try new technologies and take on work that stretches me as an engineer.
 
