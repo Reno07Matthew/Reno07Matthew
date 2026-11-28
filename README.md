@@ -36,6 +36,8 @@ I'm always keen to try new technologies and take on work that stretches me as an
 ![AWS IAM](https://img.shields.io/badge/AWS_IAM-0E1C33?style=flat-square)
 ![NVD API / CVSS](https://img.shields.io/badge/NVD_API_%2F_CVSS-0E1C33?style=flat-square)
 ![Network flow analysis](https://img.shields.io/badge/Network_flow_analysis-0E1C33?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-0E1C33?style=flat-square&logo=wireshark&logoColor=77B7FF)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0E1C33?style=flat-square&logo=burpsuite&logoColor=77B7FF)
 
 **Databases**<br>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB, Supabase">
