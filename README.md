@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=39D353&center=true&vCenter=true&width=820&lines=Cloud+%26+DevOps+%7C+Software+Development+%7C+Security;Building+things+and+the+pipelines+that+ship+them" alt="Cloud & DevOps | Software Development | Security" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=70A5FD&center=true&vCenter=true&width=820&lines=Cloud+%26+DevOps+%7C+Software+Development+%7C+Security;Building+things+and+the+pipelines+that+ship+them" alt="Cloud & DevOps | Software Development | Security" />
 
 </div>
 
@@ -36,8 +36,8 @@ and an ML-based detection-and-response research prototype.
 **Coursework and analytics**
 
 <img src="https://skillicons.dev/icons?i=java,c&theme=dark" alt="Java, C" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=0d1117" alt="Power BI" height="48" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&labelColor=0d1117" alt="Excel" height="48" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=1a1b27" alt="Power BI" height="48" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&labelColor=1a1b27" alt="Excel" height="48" />
 
 ---
 
@@ -77,10 +77,10 @@ and an ML-based detection-and-response research prototype.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Reno07Matthew&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=0d1117" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reno07Matthew&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=0d1117&langs_count=8&hide=tex,bibtex%20style" alt="Top languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Reno07Matthew&show_icons=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=a9b1d6&hide_border=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reno07Matthew&layout=compact&langs_count=8&hide=tex,bibtex%20style&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=a9b1d6&hide_border=true" alt="Top languages" height="165" />
 
-<img src="https://streak-stats.demolab.com?user=Reno07Matthew&hide_border=true&theme=chartreuse-dark&background=0d1117" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Reno07Matthew&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakNum=70a5fd&sideNums=a9b1d6&currStreakLabel=70a5fd&sideLabels=a9b1d6&dates=565f89&stroke=565f89&hide_border=true" alt="GitHub streak" />
 
 </div>
 
